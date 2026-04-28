@@ -1,0 +1,1 @@
+Together with developer **Trixarian**, who modified a script originally written in **Python** and rewrote it in **PowerShell**, the application based on this script adds compatibility with the new texture format to **NetherSX2**.
